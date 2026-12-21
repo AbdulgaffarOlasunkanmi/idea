@@ -4,6 +4,11 @@
 @import 'components/form.css' layer(components);
 @import 'components/btn.css' layer(components);
 
+@layer base {
+    html {
+      scrollbar-gutter: stable;
+    }
+  }
 
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
 @source '../../storage/framework/views/*.php';

@@ -29,7 +29,7 @@ class SessionController extends Controller
 
         $request->session()->regenerate();
 
-        return redirect()->intended('/')->with('success', 'You are now Logged In.');
+        return redirect()->intended(route('idea.index'))->with('success', 'You are now Logged In.');
     }
 
     public function destroy(Request $request)
